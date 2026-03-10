@@ -8,7 +8,7 @@ I’ve structured this workflow to separate Capability from Collaboration:
 
 * The Tools (The Hands/MCP Logic):  Search Tool: DuckDuckGoTools for real-time web context (Policies/FAQs).
 
-      * Inventory Tool: A custom-defined function that acts as a Resource (checking our internal DB).
+  * Inventory Tool: A custom-defined function that acts as a Resource (checking our internal DB).
 
 **The Team (The Voice/A2A Logic):**
 
