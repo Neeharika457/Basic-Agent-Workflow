@@ -32,12 +32,8 @@ The FAQ Agent uses DuckDuckGo to find the latest policy (Model-to-Thing).
 Synthesis: The coordination layer merges these two "Expert" opinions into one polite, markdown-formatted response for the customer.
 
 **🚀 Key Takeaways**
-Modular Design: You can swap the InventoryTool for a real SQL database without changing the agent's core instructions.
+* Modular Design: You can swap the InventoryTool for a real SQL database without changing the agent's core instructions.
 
-Specialization: By giving the Inventory Agent a strict role ("Only respond with inventory status"), we reduce "hallucinations" and keep the response professional.
+* Specialization: By giving the Inventory Agent a strict role ("Only respond with inventory status"), we reduce "hallucinations" and keep the response professional.
 
-Scalability: To add a "Shipping Agent" or a "Discount Agent," we simply add a new member to the Team.
-
-Specialization: By giving the Inventory Agent a strict role ("Only respond with inventory status"), we reduce "hallucinations" and keep the response professional.
-
-Scalability: To add a "Shipping Agent" or a "Discount Agent," we simply add a new member to the Team.
+* Scalability: To add a "Shipping Agent" or a "Discount Agent," we simply add a new member to the Team.
